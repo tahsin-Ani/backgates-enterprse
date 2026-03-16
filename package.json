@@ -1,0 +1,12 @@
+{
+  "name": "backgates-enterprise",
+  "version": "1.0.0",
+  "description": "Backgates Enterprise — AI Consulting & Implementation website",
+  "scripts": {
+    "start": "serve . -l 3000",
+    "test": "echo \"No tests configured\" && exit 0"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
